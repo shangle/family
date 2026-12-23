@@ -4,7 +4,7 @@
 
 ## Stack Choices
 
-- **Build & Routing:** **Vite 6 + TypeScript** using lightweight vanilla DOM modules (no heavy frontend framework overhead). Static bundle loads quickly and compiles cleanly in seconds.
+- **Build & Routing:** **Vite 8 + TypeScript** using lightweight vanilla DOM modules (no heavy frontend framework overhead). Static bundle loads quickly and compiles cleanly in seconds.
 - **Mapping:** **Leaflet** with **CartoDB Positron** light archival tiles to match the warm paper aesthetic. Routes use solid lines for documented migrations and dashed lines for inferred or approximate paths.
 - **Search:** **MiniSearch** client-side full-text index built dynamically in the browser over ancestors, aliases, places, timeline events, and Brick Wall Bounty Board items—no server or external search service required.
 - **Typography & Theme:** Strictly light archival parchment palette (`#f4ecdb` canvas, `#fffdf8` article sheets, `#2b241b` ink, restrained forest green / burgundy / slate blue / antique brass accents) pairing **Newsreader** (editorial serif) with **Inter** (UI sans-serif and `tabular-nums` dates).
