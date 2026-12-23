@@ -1,0 +1,1094 @@
+0 HEAD
+1 SOUR SHANGLE_RESEARCH
+2 NAME Shangle Family Tree Research Export
+2 VERS 1.0
+1 DEST WIKITREE
+1 DATE 8 DEC 2026
+1 SUBM @SUBM1@
+1 FILE shangle_family_tree.ged
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @SUBM1@ SUBM
+1 NAME Family Researcher
+0 @I1@ INDI
+1 NAME Living /Shangle/
+1 SEX M
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Living /Shangle/
+1 SEX M
+1 FAMS @F1@
+1 FAMC @F2@
+0 @I3@ INDI
+1 NAME Living /Brophy/
+1 SEX F
+1 FAMS @F1@
+1 FAMC @F3@
+0 @I4@ INDI
+1 NAME Edward Lawrence /Shangle/
+1 SEX M
+1 BIRT
+2 DATE FEB 1934
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE FEB 2002
+2 PLAC Sparta, Kent, Michigan, USA
+1 FAMS @F2@
+1 FAMC @F4@
+1 NOTE One of ten children of Rev. Karold and Pearl Shangle. Lived in Sparta, 
+2 CONC Michigan; elected to local church leadership in January 1969.
+1 SOUR @S14@
+1 SOUR @S7@
+0 @I5@ INDI
+1 NAME Living /Lundquist/
+1 SEX F
+1 FAMS @F2@
+1 FAMC @F13@
+0 @I64@ INDI
+1 NAME Garold James "Gary" /Brophy/
+1 SEX M
+1 BIRT
+2 DATE 1933
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 23 JAN 2010
+2 PLAC Sparta, Kent, Michigan, USA
+1 FAMS @F3@
+1 FAMC @F16@
+1 NOTE Raised in Cedar Springs, MI. Longtime educator and coach at Lake Odessa 
+2 CONC High School and Sparta High School. Sang in Sparta United Methodist 
+2 CONC Church choir.
+1 SOUR @S14@
+1 SOUR @S11@
+0 @I76@ INDI
+1 NAME Gail Loraine /Hodell/
+1 SEX F
+1 BIRT
+2 DATE 9 FEB 1934
+2 PLAC Cedar Springs, Kent, Michigan, USA
+1 DEAT
+2 DATE 17 NOV 2020
+2 PLAC Sparta, Kent, Michigan, USA
+1 FAMS @F3@
+1 FAMC @F18@
+1 NOTE Graduated from Cedar Springs High School and Western Michigan 
+2 CONC University. Longtime Kindergarten teacher in Sparta, Michigan; avid 
+2 CONC runner and camper.
+1 SOUR @S14@
+0 @I6@ INDI
+1 NAME Karold Albert /Shangle/
+1 TITL Rev.
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1901
+2 PLAC Sparta Township, Kent, Michigan, USA
+1 DEAT
+2 DATE 1988
+2 PLAC Michigan, USA
+1 FAMS @F4@
+1 FAMC @F5@
+1 NOTE Minister (Rev. Karold Albert Shangle). Born in Sparta Township, Kent 
+2 CONC County; later lived in Dighton (Sherman Township), Osceola County, 
+2 CONC Michigan. Father of 10 children.
+1 SOUR @S14@
+0 @I7@ INDI
+1 NAME Pearl Francis /Okonski/
+1 SEX F
+1 BIRT
+2 DATE 1904
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1994
+2 PLAC Michigan, USA
+1 FAMS @F4@
+1 NOTE Also recorded as Pearl Pauline Okonski. Daughter Betty Parker's 2022 
+2 CONC obituary lists her maiden name as Trumpatis — open research lead 
+2 CONC regarding possible Polish/Lithuanian surname change or stepfather.
+1 SOUR @S14@
+0 @I8@ INDI
+1 NAME Alice May /Shangle/
+1 SEX F
+1 BIRT
+2 DATE 1921
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1928
+2 PLAC Michigan, USA
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I9@ INDI
+1 NAME Marie H. /Shangle/
+1 SEX F
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I10@ INDI
+1 NAME Betty /Shangle/
+1 SEX F
+1 BIRT
+2 DATE 1930
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 2022
+2 PLAC Michigan, USA
+1 FAMC @F4@
+1 NOTE Married surname Parker. Her 2022 obituary lists parents as Karold & 
+2 CONC Pearl (Trumpatis) Shangle.
+1 SOUR @S14@
+0 @I11@ INDI
+1 NAME Karold "Salty" /Shangle/
+1 SEX M
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I12@ INDI
+1 NAME Donald /Shangle/
+1 SEX M
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I13@ INDI
+1 NAME Kenneth /Shangle/
+1 SEX M
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I14@ INDI
+1 NAME Earl /Shangle/
+1 SEX M
+1 FAMC @F4@
+1 SOUR @S14@
+0 @I15@ INDI
+1 NAME James Almon /Shangle/
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1859
+2 PLAC Sparta, Kent, Michigan, USA
+1 DEAT
+2 DATE 22 JUL 1940
+2 PLAC Grand Rapids, Kent, Michigan, USA
+1 FAMS @F5@
+1 NOTE Born in Sparta, Kent County, MI, in the first Michigan-born generation 
+2 CONC after pioneer Henry Shangle settled on the Rogue River by 1847. RESEARCH 
+2 CONC NOTE: Exact father among Henry Shangle's sons (Joseph Lanna, James, or 
+2 CONC David Lyman) is pending primary verification via 1860/1870 Sparta census 
+2 CONC and 1940 MI death certificate, so left unlinked to F12 pending proof.
+1 SOUR @S14@
+0 @I16@ INDI
+1 NAME Alice Celesta /Reynolds/
+1 SEX F
+1 BIRT
+2 DATE 1869
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1941
+2 PLAC Michigan, USA
+1 FAMS @F5@
+1 FAMC @F6@
+1 SOUR @S14@
+0 @I17@ INDI
+1 NAME Levi /Reynolds/
+1 SEX M
+1 FAMS @F6@
+1 NOTE Also indexed as Levi Runnells in 19th-century Michigan records.
+0 @I18@ INDI
+1 NAME R. /Mapes/
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1840
+2 PLAC Sparta, Kent, Michigan, USA
+1 DEAT
+2 DATE 24 SEP 1919
+2 PLAC Michigan, USA
+1 FAMS @F6@
+1 FAMC @F7@
+1 NOTE Born in Sparta, Michigan in 1840 — seven years before the Shangle family 
+2 CONC arrived along the Rogue River.
+0 @I19@ INDI
+1 NAME Barnabas /Mapes/
+1 SEX M
+1 BIRT
+2 DATE 1806
+2 PLAC New York, USA
+1 DEAT
+2 DATE 1878
+2 PLAC Michigan, USA
+1 FAMS @F7@
+1 FAMC @F8@
+1 SOUR @S6@
+0 @I20@ INDI
+1 NAME Patience /Morehouse/
+1 SEX F
+1 BIRT
+2 DATE 1807
+2 PLAC New York, USA
+1 DEAT
+2 DATE 1879
+2 PLAC Michigan, USA
+1 FAMS @F7@
+1 FAMC @F11@
+0 @I21@ INDI
+1 NAME Samuel /Mapes/
+1 SEX M
+1 BIRT
+2 DATE 1763
+2 PLAC Blooming Grove, Orange, New York, USA
+1 DEAT
+2 DATE 1835
+2 PLAC New York, USA
+1 FAMS @F8@
+1 FAMC @F9@
+1 NOTE Samuel Mapes Jr. Existing WikiTree profile: Mapes-446 
+2 CONC (https://www.wikitree.com/wiki/Mapes-446).
+1 SOUR @S6@
+0 @I22@ INDI
+1 NAME Lucy Ann /Corey/
+1 SEX F
+1 BIRT
+2 DATE ABT 1769
+2 PLAC New York, USA
+1 DEAT
+2 DATE 1846
+1 FAMS @F8@
+1 SOUR @S6@
+0 @I23@ INDI
+1 NAME Samuel /Mapes/
+1 SEX M
+1 BIRT
+2 DATE 14 FEB 1735
+2 PLAC Southold, Suffolk, New York Colony
+1 DEAT
+2 DATE 6 FEB 1820
+2 PLAC Howells, Orange, New York, USA
+1 FAMS @F9@
+1 FAMC @F10@
+1 NOTE Samuel Mapes Sr. Revolutionary War Patriot: signer of the 1775 Pledge to 
+2 CONC Sustain the Continental Congress and Private in the 2nd Regiment, Ulster 
+2 CONC County Militia under Col. James McClaghry. Buried Mapes Cemetery, 
+2 CONC Howells, Orange County, NY. Existing WikiTree profile: Mapes-140.
+1 SOUR @S5@
+0 @I24@ INDI
+1 NAME Mary /Smith/
+1 SEX F
+1 BIRT
+2 DATE 6 APR 1739
+2 PLAC New York Colony
+1 DEAT
+2 DATE 20 JAN 1827
+2 PLAC Orange, New York, USA
+1 FAMS @F9@
+1 SOUR @S5@
+0 @I25@ INDI
+1 NAME Jonathan /Mapes/
+1 SEX M
+1 BIRT
+2 DATE 20 JUN 1670
+2 PLAC Cutchogue, Suffolk, New York Colony
+1 DEAT
+2 DATE 4 JAN 1747
+2 PLAC Suffolk, New York Colony
+1 FAMS @F10@
+1 NOTE Pre-1700 colonial Long Island ancestor. Existing WikiTree lineage linked 
+2 CONC via son Samuel Mapes Sr. (Mapes-140).
+1 SOUR @S5@
+0 @I26@ INDI
+1 NAME Mary /Terry/
+1 SEX F
+1 BIRT
+2 DATE 1701
+2 PLAC Suffolk, New York Colony
+1 DEAT
+2 DATE 1755
+2 PLAC New York Colony
+1 FAMS @F10@
+1 SOUR @S5@
+0 @I28@ INDI
+1 NAME Unknown /Morehouse/
+1 SEX M
+1 FAMS @F11@
+1 NOTE Father of Patience Morehouse (1807-1879). First name pending 
+2 CONC verification.
+0 @I27@ INDI
+1 NAME Olive /Sanford/
+1 SEX F
+1 BIRT
+2 DATE 1779
+2 PLAC Warwick, Orange, New York, USA
+1 DEAT
+2 DATE 1864
+1 FAMS @F11@
+1 FAMC @F21@
+0 @I29@ INDI
+1 NAME Ezra /Sanford/
+1 SEX M
+1 BIRT
+2 DATE 1747
+2 PLAC Killingworth, Middlesex, Connecticut Colony
+1 DEAT
+2 DATE 1822
+2 PLAC New York, USA
+1 FAMS @F21@
+0 @I30@ INDI
+1 NAME Annatje /Hopper/
+1 SEX F
+1 BIRT
+2 DATE 1753
+2 PLAC Clarkstown, Orange, New York Colony
+1 DEAT
+2 DATE 1841
+2 PLAC New York, USA
+1 FAMS @F21@
+1 FAMC @F22@
+0 @I31@ INDI
+1 NAME Matthias Paulus /Hopper/
+1 SEX M
+1 BIRT
+2 DATE ABT 1720
+2 PLAC New York Colony
+1 DEAT
+2 DATE 1760
+2 PLAC New York Colony
+1 FAMS @F22@
+0 @I32@ INDI
+1 NAME Aaltje /Kuyper/
+1 SEX F
+1 BIRT
+2 DATE ABT 1722
+2 PLAC New York Colony
+1 DEAT
+2 DATE 1799
+2 PLAC New York, USA
+1 FAMS @F22@
+0 @I33@ INDI
+1 NAME Heinrich /Schenkel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1690
+2 PLAC Edenkoben, Palatinate, Germany
+1 DEAT
+2 DATE JUN 1769
+2 PLAC Morris, New Jersey, British Colonial America
+1 FAMS @F23@
+1 NOTE Palatine German immigrant (also recorded as 'Duke Henry Schenkle'; 
+2 CONC WikiTree Schenkel-398 lists birth year 1677). Sailed from Rotterdam on 
+2 CONC the ship Robert and Alice, arriving in Philadelphia 11 Sep 1738. Will 
+2 CONC proved June 1769/1770 in New Jersey. Children anglicized surname to 
+2 CONC Shangle.
+1 SOUR @S3@
+0 @I34@ INDI
+1 NAME Anna Margaretha /Neighbor/
+1 SEX F
+1 FAMS @F23@
+1 NOTE Listed as wife of Heinrich Schenkel on WikiTree (Schenkel-398).
+1 SOUR @S3@
+0 @I35@ INDI
+1 NAME John Peter /Shangle/
+1 SEX M
+1 BIRT
+2 DATE 16 FEB 1750
+2 PLAC Morris, New Jersey, British Colonial America
+1 DEAT
+2 DATE 1823
+2 PLAC Monmouth, New Jersey, USA
+1 FAMS @F24@
+1 FAMC @F23@
+1 NOTE Born John Peter Schenkel; anglicized to Shangle. Existing WikiTree 
+2 CONC profile: Schenkel-397 (https://www.wikitree.com/wiki/Schenkel-397).
+1 SOUR @S4@
+0 @I36@ INDI
+1 NAME Henry /Shangle/
+1 SEX M
+1 BIRT
+2 DATE ABT 1797
+2 PLAC New Jersey, USA
+1 DEAT
+2 DATE ABT 1856
+2 PLAC Sparta, Kent, Michigan, USA
+1 FAMS @F12@
+1 FAMC @F24@
+1 NOTE Pioneer settler of Kent County, Michigan. Established 'Shangle's place 
+2 CONC on the Rogue River just east of what is now Sparta' by 1847; enumerated 
+2 CONC in 1850 Sparta Township census.
+1 SOUR @S4@
+0 @I37@ INDI
+1 NAME Rachel /Emmons/
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+2 PLAC New Jersey, USA
+1 DEAT
+2 DATE 19 FEB 1897
+2 PLAC Midland, Michigan, USA
+1 FAMS @F12@
+1 NOTE Also recorded as dying 19 Feb 1898 in Midland County, Michigan. 
+2 CONC Enumerated in 1850 and 1860 Sparta Township censuses.
+0 @I38@ INDI
+1 NAME Joseph Lanna /Shangle/
+1 SEX M
+1 FAMC @F12@
+0 @I39@ INDI
+1 NAME James /Shangle/
+1 SEX M
+1 FAMC @F12@
+0 @I40@ INDI
+1 NAME David Lyman /Shangle/
+1 SEX M
+1 FAMC @F12@
+0 @I41@ INDI
+1 NAME Olivia /Shangle/
+1 SEX F
+1 FAMC @F12@
+0 @I42@ INDI
+1 NAME Stephen /Shangle/
+1 SEX M
+1 BIRT
+2 DATE ABT 1825
+2 PLAC New Jersey, USA
+1 NOTE COLLATERAL COUSIN (exact parents in the Heinrich Schenkel line pending 
+2 CONC NYC/Brooklyn census & death certificate verification). Served as a 19th 
+2 CONC Ward NYC Metropolitan Police patrolman during the July 4-5, 1857 Dead 
+2 CONC Rabbits Riot; depicted (misspelled 'Shangles') in Frank Leslie's 
+2 CONC Illustrated Newspaper (18 Jul 1857, LOC LC-USZ62-121644). Walked unarmed 
+2 CONC without badge or club with Officer Ellis to the Mulberry St. barricades 
+2 CONC at 8:00 p.m. on July 4, 1857 to demand a truce. Later served as federal 
+2 CONC Night Inspector at the New York Custom-House (1875-1883+). Listed at 80 
+2 CONC 1/2 Reid Ave., Brooklyn, NY in the 1911 Shangle family tree notes.
+1 SOUR @S1@
+1 SOUR @S2@
+0 @I43@ INDI
+1 NAME Wesley J. /Lundquist/
+1 SEX M
+1 BIRT
+2 DATE 1 FEB 1912
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 8 SEP 1975
+2 PLAC Grand Rapids, Kent, Michigan, USA
+1 FAMS @F13@
+1 FAMC @F14@
+1 NOTE One of 13 children of Albert Lundquist and Emma Helena Klint. Farmed in 
+2 CONC Casnovia Township (Muskegon County), Kent City, and spent ~26 years in 
+2 CONC Sparta, Michigan.
+1 SOUR @S8@
+0 @I44@ INDI
+1 NAME Garnet Maud /Austin/
+1 SEX F
+1 BIRT
+2 DATE 1911
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1997
+2 PLAC Michigan, USA
+1 FAMS @F13@
+1 FAMC @F15@
+1 NOTE Also spelled Garnett. Raised family with Wesley Lundquist across 
+2 CONC Casnovia Township, Kent City, and Sparta, Michigan.
+1 SOUR @S10@
+0 @I45@ INDI
+1 NAME Loreen /Lundquist/
+1 SEX F
+1 BIRT
+2 DATE 4 JUN 1936
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE AUG 2024
+2 PLAC Michigan, USA
+1 FAMC @F13@
+1 NOTE Later resided in Scottville and Grandville, Michigan.
+0 @I46@ INDI
+1 NAME Living /Lundquist/
+1 SEX F
+1 FAMC @F13@
+0 @I47@ INDI
+1 NAME Living /Lundquist/
+1 SEX M
+1 FAMC @F13@
+0 @I48@ INDI
+1 NAME Living /Lundquist/
+1 SEX F
+1 FAMC @F13@
+0 @I49@ INDI
+1 NAME Albert /Lundquist/
+1 SEX M
+1 BIRT
+2 DATE ABT 1871
+1 DEAT
+2 DATE AFT JAN 1949
+2 PLAC Michigan, USA
+1 FAMS @F14@
+1 NOTE Father of 13 children in the Casnovia/Sparta Swedish farming community. 
+2 CONC Lived on Vine Street in Sparta, MI; closed the Vine St. house in January 
+2 CONC 1949 to stay with daughters in Grand Rapids.
+1 SOUR @S9@
+0 @I50@ INDI
+1 NAME Emma Helena /Klint/
+1 SEX F
+1 BIRT
+2 DATE ABT 1878
+1 DEAT
+2 DATE AFT SEP 1944
+2 PLAC Michigan, USA
+1 FAMS @F14@
+1 NOTE Swedish heritage (Klint surname). Mother of 13 children. The 
+2 CONC Sentinel-Leader (7 Sep 1944) noted she had been confined to her bed 
+2 CONC since April 1944.
+1 SOUR @S9@
+0 @I51@ INDI
+1 NAME Lila H. /Lundquist/
+1 SEX F
+1 FAMC @F14@
+0 @I52@ INDI
+1 NAME Irene Helen /Lundquist/
+1 SEX F
+1 FAMC @F14@
+0 @I53@ INDI
+1 NAME Clinton Albert /Lundquist/
+1 SEX M
+1 FAMC @F14@
+1 SOUR @S8@
+0 @I54@ INDI
+1 NAME Stanley Oscar August /Lundquist/
+1 SEX M
+1 FAMC @F14@
+0 @I55@ INDI
+1 NAME Charlotte Morienne /Lundquist/
+1 SEX F
+1 FAMC @F14@
+0 @I56@ INDI
+1 NAME Unknown /Austin/
+1 SEX M
+1 FAMS @F15@
+1 NOTE Father of Garnet Maud Austin and her Ravenna, MI siblings. Exact first 
+2 CONC name pending 1910/1920 Ravenna census verification.
+1 SOUR @S10@
+0 @I57@ INDI
+1 NAME Mrs. Unknown /Austin/
+1 SEX F
+1 BIRT
+2 DATE ABT 1879
+1 DEAT
+2 DATE DEC 1960
+2 PLAC Marne, Ottawa, Michigan, USA
+1 FAMS @F15@
+1 NOTE Died age 81 in Marne, MI; buried in Bennett Cemetery (Rev. Peter 
+2 CONC Muyskens officiating). Survived by sister Mrs. Mark Doxsie of Florida, 
+2 CONC 26 grandchildren, and 16 great-grandchildren. First name obscured in OCR 
+2 CONC of 28 Dec 1960 Sentinel-Leader obituary.
+1 SOUR @S10@
+0 @I58@ INDI
+1 NAME Clarence /Austin/
+1 SEX M
+1 FAMC @F15@
+1 NOTE Resided in Ravenna, Michigan.
+1 SOUR @S10@
+0 @I59@ INDI
+1 NAME Ward /Austin/
+1 SEX M
+1 FAMC @F15@
+1 NOTE Resided in Ravenna, Michigan.
+1 SOUR @S10@
+0 @I60@ INDI
+1 NAME Donald /Austin/
+1 SEX M
+1 FAMC @F15@
+1 NOTE Resided in Ravenna, Michigan.
+1 SOUR @S10@
+0 @I61@ INDI
+1 NAME Vernon /Austin/
+1 SEX M
+1 FAMC @F15@
+1 NOTE Resided in Ravenna, Michigan.
+1 SOUR @S10@
+0 @I62@ INDI
+1 NAME Iva /Austin/
+1 SEX F
+1 FAMC @F15@
+1 NOTE Married William Zeedyk of Muskegon, Michigan.
+1 SOUR @S10@
+0 @I63@ INDI
+1 NAME Oscar V. /Averill/
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1983
+2 PLAC Michigan, USA
+1 FAMC @F15@
+1 NOTE Listed as a son in the 28 Dec 1960 Austin obituary (resided in Kent 
+2 CONC City, MI). RESEARCH NOTE: FamilySearch also links Oscar V. Averill as 
+2 CONC husband of Blanche D. Austin (1899-1995); check 1910/1920 Ravenna census 
+2 CONC to confirm whether half-brother or son-in-law.
+1 SOUR @S10@
+0 @I65@ INDI
+1 NAME Samuel Harrison /Brophy/
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1964
+2 PLAC Michigan, USA
+1 FAMS @F16@
+1 NOTE Also known as Harrison Brophy. Married Ethel Mildred Friend on 23 Feb 
+2 CONC 1918. Lived in Sylvan Township and Evart, Osceola County, Michigan.
+1 SOUR @S12@
+0 @I66@ INDI
+1 NAME Ethel Mildred /Friend/
+1 SEX F
+1 BIRT
+2 DATE 1893
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 13 MAY 1971
+2 PLAC Michigan, USA
+1 FAMS @F16@
+1 FAMC @F17@
+1 SOUR @S12@
+0 @I67@ INDI
+1 NAME Christena Claribel /Brophy/
+1 SEX F
+1 BIRT
+2 DATE 1918
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 2006
+2 PLAC Michigan, USA
+1 FAMC @F16@
+1 NOTE Married surname Watson.
+1 SOUR @S12@
+0 @I68@ INDI
+1 NAME Franklin Friend /Brophy/
+1 SEX M
+1 BIRT
+2 DATE 1920
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 15 NOV 1944
+2 PLAC France
+1 FAMC @F16@
+1 NOTE Killed in action during World War II at age 24 (Lorraine Campaign, 
+2 CONC eastern France). Buried at Lorraine American Cemetery and Memorial, 
+2 CONC Saint-Avold, Moselle, France.
+1 SOUR @S12@
+0 @I69@ INDI
+1 NAME David Edgar /Brophy/
+1 SEX M
+1 BIRT
+2 DATE 1922
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 2011
+2 PLAC Michigan, USA
+1 FAMC @F16@
+0 @I70@ INDI
+1 NAME Paul Harrison /Brophy/
+1 SEX M
+1 BIRT
+2 DATE 1926
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1990
+2 PLAC Michigan, USA
+1 FAMC @F16@
+1 SOUR @S12@
+0 @I71@ INDI
+1 NAME Mary Joann /Brophy/
+1 SEX F
+1 BIRT
+2 DATE 1928
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 2004
+2 PLAC Michigan, USA
+1 FAMC @F16@
+1 NOTE Married surname Shook.
+1 SOUR @S12@
+0 @I72@ INDI
+1 NAME George Edgar /Friend/
+1 SEX M
+1 FAMS @F17@
+0 @I73@ INDI
+1 NAME Clara Belle /Lepard/
+1 SEX F
+1 FAMS @F17@
+0 @I74@ INDI
+1 NAME Ceril George /Friend/
+1 SEX M
+1 FAMC @F17@
+1 NOTE Ceril George Friend Sr.
+0 @I75@ INDI
+1 NAME Sylvan Edison /Friend/
+1 SEX M
+1 FAMC @F17@
+0 @I77@ INDI
+1 NAME Hollis R. /Hodell/
+1 SEX M
+1 DEAT
+2 DATE MAY 1980
+2 PLAC Cedar Springs, Kent, Michigan, USA
+1 FAMS @F18@
+1 FAMC @F19@
+1 NOTE Resided in Cedar Springs, Kent County, Michigan. Son of David and Nina 
+2 CONC Hodell of White Cloud, Newaygo County, Michigan.
+1 SOUR @S13@
+0 @I78@ INDI
+1 NAME Lucile /Russell/
+1 SEX F
+1 BIRT
+2 DATE ABT 1910
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE 1 MAR 2005
+2 PLAC Cedar Springs, Kent, Michigan, USA
+1 FAMS @F18@
+1 FAMC @F20@
+1 NOTE Lived to age 94. Graduated 1931; served on the Cedar Springs School 
+2 CONC Board and was deeply active in Girl Scouts.
+0 @I79@ INDI
+1 NAME Living /Hodell/
+1 SEX F
+1 FAMC @F18@
+0 @I80@ INDI
+1 NAME Living /Hodell/
+1 SEX F
+1 FAMC @F18@
+0 @I81@ INDI
+1 NAME David /Hodell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1855
+1 DEAT
+2 DATE 4 FEB 1922
+2 PLAC White Cloud, Newaygo, Michigan, USA
+1 FAMS @F19@
+1 NOTE Collapsed and died suddenly at age 67 outside White Cloud, MI on 4 Feb 
+2 CONC 1922 after dinner and coffee. Initially ruled a stroke; August 1922 
+2 CONC exhumation found lethal strychnine, triggering one of Michigan's most 
+2 CONC sensational murder trials.
+1 SOUR @S13@
+0 @I82@ INDI
+1 NAME Nina /Unknown/
+1 SEX F
+1 FAMS @F19@
+1 NOTE Wife of David Hodell of White Cloud, Michigan; maiden name pending 
+2 CONC verification.
+1 SOUR @S13@
+0 @I83@ INDI
+1 NAME Romie "Doc" /Hodell/
+1 SEX M
+1 BIRT
+2 DATE ABT 1896
+2 PLAC Michigan, USA
+1 DEAT
+2 DATE MAY 1922
+2 PLAC White Cloud, Newaygo, Michigan, USA
+1 FAMC @F19@
+1 NOTE Worked as a 'stumper' clearing logging stumps with horses and chains 
+2 CONC near White Cloud, MI. Found dead in a barn in May 1922 at age 26 in a 
+2 CONC staged hanging; subject of the famous 1922 White Cloud murder case 
+2 CONC (featured on Curator 135, Feb 2026).
+1 SOUR @S13@
+0 @I84@ INDI
+1 NAME Gayle /Hodell/
+1 SEX M
+1 FAMC @F19@
+1 SOUR @S13@
+0 @I85@ INDI
+1 NAME Forrest /Hodell/
+1 SEX M
+1 FAMC @F19@
+1 SOUR @S13@
+0 @I86@ INDI
+1 NAME Wayne /Hodell/
+1 SEX M
+1 FAMC @F19@
+1 SOUR @S13@
+0 @I87@ INDI
+1 NAME Unknown /Russell/
+1 SEX M
+1 FAMS @F20@
+1 NOTE Father of Lucile, Elvert, Laurence, and Ernest Russell.
+0 @I88@ INDI
+1 NAME Unknown /Unknown/
+1 SEX F
+1 FAMS @F20@
+1 NOTE Mother of Lucile, Elvert, Laurence, and Ernest Russell.
+0 @I89@ INDI
+1 NAME Elvert /Russell/
+1 SEX M
+1 FAMC @F20@
+0 @I90@ INDI
+1 NAME Laurence "Larry" /Russell/
+1 SEX M
+1 FAMC @F20@
+0 @I91@ INDI
+1 NAME Ernest /Russell/
+1 SEX M
+1 FAMC @F20@
+1 NOTE Resided in Greenville, Montcalm County, Michigan.
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+0 @F3@ FAM
+1 HUSB @I64@
+1 WIFE @I76@
+1 CHIL @I3@
+0 @F4@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 CHIL @I10@
+1 CHIL @I4@
+1 CHIL @I11@
+1 CHIL @I12@
+1 CHIL @I13@
+1 CHIL @I14@
+0 @F5@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I6@
+0 @F6@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I16@
+0 @F7@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I18@
+0 @F8@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I19@
+0 @F9@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 MARR
+2 DATE 14 NOV 1755
+2 PLAC Wallkill, Orange, New York Colony
+1 CHIL @I21@
+1 SOUR @S5@
+0 @F10@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I23@
+1 SOUR @S5@
+0 @F11@ FAM
+1 HUSB @I28@
+1 WIFE @I27@
+1 CHIL @I20@
+0 @F21@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I27@
+0 @F22@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I30@
+0 @F23@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I35@
+1 SOUR @S3@
+0 @F24@ FAM
+1 HUSB @I35@
+1 CHIL @I36@
+1 SOUR @S4@
+0 @F12@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I38@
+1 CHIL @I39@
+1 CHIL @I40@
+1 CHIL @I41@
+0 @F13@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I45@
+1 CHIL @I5@
+1 CHIL @I46@
+1 CHIL @I47@
+1 CHIL @I48@
+0 @F14@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I43@
+1 CHIL @I51@
+1 CHIL @I52@
+1 CHIL @I53@
+1 CHIL @I54@
+1 CHIL @I55@
+0 @F15@ FAM
+1 HUSB @I56@
+1 WIFE @I57@
+1 CHIL @I44@
+1 CHIL @I58@
+1 CHIL @I59@
+1 CHIL @I60@
+1 CHIL @I61@
+1 CHIL @I62@
+1 CHIL @I63@
+1 SOUR @S10@
+0 @F16@ FAM
+1 HUSB @I65@
+1 WIFE @I66@
+1 MARR
+2 DATE 23 FEB 1918
+2 PLAC Michigan, USA
+1 CHIL @I67@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I64@
+1 SOUR @S12@
+0 @F17@ FAM
+1 HUSB @I72@
+1 WIFE @I73@
+1 CHIL @I66@
+1 CHIL @I74@
+1 CHIL @I75@
+0 @F18@ FAM
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I76@
+1 CHIL @I79@
+1 CHIL @I80@
+0 @F19@ FAM
+1 HUSB @I81@
+1 WIFE @I82@
+1 CHIL @I77@
+1 CHIL @I83@
+1 CHIL @I84@
+1 CHIL @I85@
+1 CHIL @I86@
+1 SOUR @S13@
+0 @F20@ FAM
+1 HUSB @I87@
+1 WIFE @I88@
+1 CHIL @I78@
+1 CHIL @I89@
+1 CHIL @I90@
+1 CHIL @I91@
+0 @S1@ SOUR
+1 TITL Frank Leslie's Illustrated Newspaper (18 Jul 1857, p. 109) - Library of 
+2 CONC Congress Print LC-USZ62-121644
+1 AUTH Frank Leslie's Illustrated Newspaper
+1 PUBL Library of Congress Prints and Photographs Division, Washington, D.C.
+1 NOTE Wood engraving depicting four scenes from the July 4-5, 1857 Dead 
+2 CONC Rabbits riot in the Sixth Ward, NYC, including 'a Dead Rabbit, falling 
+2 CONC at the feet of policeman Shangles' (Stephen Shangle). URL: 
+2 CONC https://www.loc.gov/pictures/item/98510936/
+0 @S2@ SOUR
+1 TITL Official Register of the United States (1881, 1883) - Collector's Dept., 
+2 CONC New York Custom-House
+1 AUTH United States Department of the Interior
+1 PUBL Government Printing Office, Washington, D.C.
+1 NOTE Lists Stephen Shangle, born in New Jersey, appointed from New York, 
+2 CONC serving as Night Inspector at the New York Custom-House (1875-1883+).
+0 @S3@ SOUR
+1 TITL WikiTree Profile: Heinrich Schenkel (1677/1690-1769) [Schenkel-398]
+1 AUTH WikiTree Collaborative Genealogy
+1 PUBL WikiTree.com
+1 NOTE Documents Palatine immigrant Heinrich Schenkel arriving in Philadelphia 
+2 CONC 11 Sep 1738 aboard the ship Robert and Alice, will proved in New Jersey 
+2 CONC 1769/1770. URL: https://www.wikitree.com/wiki/Schenkel-398
+0 @S4@ SOUR
+1 TITL WikiTree Profile: John Peter (Schenkel) Shangle (1750-1823) 
+2 CONC [Schenkel-397]
+1 AUTH WikiTree Collaborative Genealogy
+1 PUBL WikiTree.com
+1 NOTE Documents John Peter (Schenkel) Shangle, born 16 Feb 1750 in Morris 
+2 CONC County, NJ, died 1823 in Monmouth County, NJ, son of Heinrich Schenkel 
+2 CONC and father of Henry Shangle. URL: 
+2 CONC https://www.wikitree.com/wiki/Schenkel-397
+0 @S5@ SOUR
+1 TITL WikiTree Profile: Samuel Mapes Sr. (1735-1820) [Mapes-140]
+1 AUTH WikiTree Collaborative Genealogy
+1 PUBL WikiTree.com
+1 NOTE Documents Revolutionary War Private Samuel Mapes Sr. (2nd Regiment, 
+2 CONC Ulster County Militia; 1775 Pledge signer), born 14 Feb 1735 Southold, 
+2 CONC NY, died 6 Feb 1820 Howells, Orange County, NY. URL: 
+2 CONC https://www.wikitree.com/wiki/Mapes-140
+0 @S6@ SOUR
+1 TITL WikiTree Profile: Samuel Mapes Jr. (1763-1835) [Mapes-446]
+1 AUTH WikiTree Collaborative Genealogy
+1 PUBL WikiTree.com
+1 NOTE Documents Samuel Mapes Jr. (1763-1835), son of Samuel Mapes Sr. and Mary 
+2 CONC Smith, father of Barnabas Mapes. URL: 
+2 CONC https://www.wikitree.com/wiki/Mapes-446
+0 @S7@ SOUR
+1 TITL The Sentinel-Leader (Sparta, MI) - 29 Jan 1969, p. 2
+1 AUTH Sparta Township Historical Commission Digital Archive
+1 PUBL spartahistory.org
+1 NOTE Notes Edward Shangle elected for a one-year term in local church 
+2 CONC leadership in Sparta, Michigan. URL: 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1969/The%20Sentinel%20Leader%20-%2001-29-1969%20-%20Page%202.pdf
+0 @S8@ SOUR
+1 TITL The Sentinel-Leader (Sparta, MI) - Feb 1941, p. 2 & 22 May 1941, p. 12
+1 AUTH Sparta Township Historical Commission Digital Archive
+1 PUBL spartahistory.org
+1 NOTE Local items noting Wesley Lundquist's February birthday celebration and 
+2 CONC May 1941 visit to his brother and Hart, MI. URLs: 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1941/The%20Sentinel%20Leader%20-%2002_1941%20-%20Page%202%20.pdf 
+2 CONC and 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1941/The%20Sentinel%20Leader%20-%2005_1941%20-%20Page%2012%20.pdf
+0 @S9@ SOUR
+1 TITL The Sentinel-Leader (Sparta, MI) - 7 Sep 1944, p. 5 & Jan 1949, p. 5
+1 AUTH Sparta Township Historical Commission Digital Archive
+1 PUBL spartahistory.org
+1 NOTE Reports Mrs. Albert Lundquist confined to bed since April 1944, and 
+2 CONC Albert Lundquist closing his house on Vine St., Sparta in Jan 1949 to 
+2 CONC stay with daughters in Grand Rapids. URLs: 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1944/The%20Sentinel%20Leader%20-%2009_1944%20-%20Page%205%20.pdf 
+2 CONC and 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1949/The%20Sentinel%20Leader%20-%2001_1949%20-%20Page%205%20.pdf
+0 @S10@ SOUR
+1 TITL The Sentinel-Leader (Sparta, MI) - 28 Dec 1960 (Austin Obituary)
+1 AUTH Sparta Township Historical Commission Digital Archive
+1 PUBL spartahistory.org
+1 NOTE Obituary for Mrs. Austin (age 81, died Marne, MI; buried Bennett 
+2 CONC Cemetery), listing children Clarence, Ward, Donald, and Vernon Austin, 
+2 CONC Oscar Averill, Mrs. Wesley (Garnet) Lundquist, and Mrs. William (Iva) 
+2 CONC Zeedyk.
+0 @S11@ SOUR
+1 TITL The Sentinel-Leader & North Kent Leader (Sparta, MI) - 1966-1977 (Brophy 
+2 CONC & Shangle School Items)
+1 AUTH Sparta Township Historical Commission Digital Archive
+1 PUBL spartahistory.org
+1 NOTE Covers Coach Gary Brophy (23 Feb 1966, p. 6; 24 Aug 1977, p. 28) and 
+2 CONC Sparta High School 1977 student-athlete items (25 May 1977, p. 24; 30 Nov 
+2 CONC 1977, p. 26). URLs: 
+2 CONC https://spartahistory.org/newspaper_splits/The%20Sentinel%20Leader/1966/The%20Sentinel%20Leader%20-%2002-23-1966%20-%20Page%206.pdf 
+2 CONC and 
+2 CONC https://spartahistory.org/newspaper_splits/North%20Kent%20Leader/1977/05_1977/North%20Kent%20Leader%20-%2005-25-1977%20-%20Page%2024.pdf
+0 @S12@ SOUR
+1 TITL FamilySearch Record: Franklin Friend Brophy (1920-1944) [G93C-WWN]
+1 AUTH FamilySearch / U.S. Census 1940 / WWII Draft Registration / Lorraine 
+2 CONC American Cemetery
+1 PUBL FamilySearch.org
+1 NOTE Documents Franklin Friend Brophy (1920 - 15 Nov 1944), son of Samuel 
+2 CONC Harrison Brophy and Ethel Mildred Friend, buried at Lorraine American 
+2 CONC Cemetery and Memorial, Saint-Avold, Moselle, France. URL: 
+2 CONC https://ancestors.familysearch.org/en/G93C-WWN
+0 @S13@ SOUR
+1 TITL Curator 135 Historical Podcast - Episode 102: 'Trouble in White Cloud: 
+2 CONC The Story of the Hodells and Dudgeons' (Feb 2026)
+1 AUTH Nathan Olli
+1 PUBL curator135.com
+1 NOTE Historical investigation into the Feb 4, 1922 death of David Hodell (age 
+2 CONC 67) and May 1922 death of Romie 'Doc' Hodell (age 26) near White Cloud, 
+2 CONC Newaygo County, Michigan. URL: 
+2 CONC https://curator135.com/2026/02/27/trouble-in-white-cloud-the-story-of-the-hodells-and-dudgeons/
+0 @S14@ SOUR
+1 TITL Shangle Family Tree (Ancestry.com Fan Chart & Family Oral Records)
+1 AUTH Family researcher
+1 PUBL Personal Family Records
+1 NOTE Family chart providing core lineage from the (living, withheld) root 
+2 CONC generations back to Edward Lawrence Shangle, Garold James Brophy, Gail 
+2 CONC Loraine Hodell, Karold Albert Shangle, and Pearl Okonski.
+0 TRLR

@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {"id":"sanford","name":"Sanford line","color":"#2f6b3f","blurb":"Hertfordshire and Essex to the Connecticut shore, then to the mountains of Warwick, NY.","steps":[
+      {"year":1585,"name":"Much Hadham, England","lat":51.857,"lon":0.0,"text":"Ezekiel Sanford is baptized in Hertfordshire.","certainty":"strong","person":"R18"},
+      {"year":1608,"name":"Hatfield Broad Oak, Essex","lat":51.834,"lon":0.2,"text":"Thomas Sanford is born.","certainty":"verified","person":"R16"},
+      {"year":1634,"name":"Dorchester, Massachusetts","lat":42.30,"lon":-71.07,"text":"Thomas joins the Puritan Great Migration; freeman in 1637; son Ezekiel born 1637.","certainty":"verified","person":"R16"},
+      {"year":1641,"name":"Milford, Connecticut","lat":41.222,"lon":-73.057,"text":"The family moves to the new Milford plantation.","certainty":"verified","person":"R16"},
+      {"year":1747,"name":"Killingworth, Connecticut","lat":41.36,"lon":-72.57,"text":"Ezra Sanford is born (5 Apr 1747).","certainty":"verified","person":"I29"},
+      {"year":1770,"name":"Warwick, New York","lat":41.256,"lon":-74.36,"text":"Ezra builds a mill on Mistucky Brook above Warwick. Move date approximate ('before the Revolution').","certainty":"inferred","person":"I29"}
+    ]},
+    {"id":"purrier","name":"Purrier / Mapes / Terry","color":"#8c2f2f","blurb":"Olney and Norfolk to Massachusetts, Long Island, and Orange County, NY.","steps":[
+      {"year":1599,"name":"Olney, Buckinghamshire","lat":52.155,"lon":-0.70,"text":"William Purrier is born about 1599.","certainty":"verified","person":"R32"},
+      {"year":1635,"name":"Boston, Massachusetts","lat":42.36,"lon":-71.06,"text":"The Purriers arrive aboard the Hopewell (sailed 3 Apr 1635).","certainty":"verified","person":"R32"},
+      {"year":1640,"name":"Ipswich / Salisbury, MA","lat":42.75,"lon":-70.85,"text":"Early New England residence; exact dates not yet sourced.","certainty":"inferred","person":"R32"},
+      {"year":1652,"name":"Southold, Long Island","lat":41.06,"lon":-72.43,"text":"Purrier, Terry and Mapes families settle Southold.","certainty":"verified","person":"R36"},
+      {"year":1670,"name":"Cutchogue, Long Island","lat":40.99,"lon":-72.48,"text":"Jonathan Mapes is born (20 Jun 1670).","certainty":"verified","person":"I25"},
+      {"year":1755,"name":"Wallkill / Howells, Orange County, NY","lat":41.43,"lon":-74.42,"text":"Samuel Mapes Sr. marries Mary Smith (14 Nov 1755) and settles Orange County.","certainty":"verified","person":"I23"}
+    ]},
+    {"id":"hopper","name":"Hopper / Quackenbosch / Kuyper","color":"#c2751a","blurb":"The Netherlands and Norway to New Amsterdam, Hackensack, and Rockland County.","steps":[
+      {"year":1627,"name":"The Netherlands","lat":52.37,"lon":4.90,"text":"Andries Willemszen Hoppe is born about 1627.","certainty":"strong","person":"R24"},
+      {"year":1640,"name":"Norway (Geertje's birthplace)","lat":60.39,"lon":5.32,"text":"Geertje Hendricks Rijcken is born in Norway. Exact town unknown, Bergen used as a marker.","certainty":"inferred","person":"R25"},
+      {"year":1653,"name":"New Amsterdam","lat":40.71,"lon":-74.01,"text":"Andries serves in the Burgher Corps; Burgher in 1657.","certainty":"strong","person":"R24"},
+      {"year":1690,"name":"Hackensack, New Jersey","lat":40.886,"lon":-74.043,"text":"Paulus Hopper is born; the Hopper farm stays in the family nearly to 1900.","certainty":"strong","person":"R20"},
+      {"year":1753,"name":"Clarkstown / Nyack, Rockland County, NY","lat":41.09,"lon":-73.92,"text":"Annatje Hopper is born; Kuyper roots at Nyack and Tappan.","certainty":"strong","person":"I30"}
+    ]},
+    {"id":"shangle","name":"Shangle / Schenkel","color":"#35557a","blurb":"From the Palatinate to Philadelphia, New Jersey, New York, and Michigan.","steps":[
+      {"year":1690,"name":"Edenkoben, Palatinate","lat":49.28,"lon":8.12,"text":"Heinrich Schenkel is born (about 1690; WikiTree says 1677).","certainty":"strong","person":"I33"},
+      {"year":1738,"name":"Rotterdam to Philadelphia","lat":39.95,"lon":-75.17,"text":"Robert and Alice arrives 11 Sep 1738.","certainty":"strong","person":"I33"},
+      {"year":1750,"name":"Morris County, New Jersey","lat":40.797,"lon":-74.48,"text":"John Peter Schenkel (Shangle) is born 16 Feb 1750.","certainty":"strong","person":"I35"},
+      {"year":1790,"name":"Monmouth County, New Jersey","lat":40.26,"lon":-74.27,"text":"John Peter dies here in 1823. Move date approximate.","certainty":"inferred","person":"I35"},
+      {"year":1832,"name":"New York State","lat":42.8,"lon":-76.2,"text":"Joseph Lanna Shangle is born in New York (21 Mar 1832). Exact town unknown.","certainty":"inferred","person":"I38"},
+      {"year":1847,"name":"Sparta, Kent County, Michigan","lat":43.16,"lon":-85.71,"text":"Henry Shangle's place on the Rogue River.","certainty":"verified","person":"I36"},
+      {"year":1870,"name":"Chittenden, Rutland County, Vermont","lat":43.71,"lon":-72.96,"text":"A brief detour: William Miner Shangle's life history places the family here in 1870.","certainty":"strong","person":"R3"},
+      {"year":1872,"name":"Back to Sparta, Michigan","lat":43.165,"lon":-85.70,"text":"The family returns; return year approximate.","certainty":"inferred","person":"I38"}
+    ]},
+    {"id":"michigan","name":"Michigan convergence","color":"#6b4e9b","blurb":"Shangle, Mapes, Lundquist, Austin, Brophy, Friend and Hodell families meet across west Michigan.","pins":true,"steps":[
+      {"year":1840,"name":"Sparta","lat":43.16,"lon":-85.71,"text":"R. Mapes born 1840; the Shangles arrive by 1847.","certainty":"verified","person":"I18"},
+      {"year":1900,"name":"Casnovia","lat":43.23,"lon":-85.80,"text":"Lundquist farm family, Swedish farming community.","certainty":"strong","person":"I43"},
+      {"year":1910,"name":"Ravenna","lat":43.19,"lon":-86.02,"text":"Austin family home.","certainty":"strong","person":"I44"},
+      {"year":1918,"name":"Evart","lat":43.90,"lon":-85.26,"text":"Samuel Harrison Brophy marries Ethel Friend (23 Feb 1918) and lives in Sylvan Township and Evart.","certainty":"verified","person":"I65"},
+      {"year":1874,"name":"Lake Odessa","lat":42.78,"lon":-85.14,"text":"Clara Belle LePard born 9 Nov 1874.","certainty":"strong","person":"I73"},
+      {"year":1922,"name":"White Cloud","lat":43.55,"lon":-85.77,"text":"The Hodell case.","certainty":"verified","person":"I81"},
+      {"year":1922,"name":"Grant (Ashland Center Cemetery)","lat":43.34,"lon":-85.81,"text":"David Hodell is exhumed twice here in 1922.","certainty":"verified","person":"I81"},
+      {"year":1934,"name":"Cedar Springs","lat":43.22,"lon":-85.55,"text":"Gail Loraine Hodell is born 9 Feb 1934; Gary Brophy raised here.","certainty":"verified","person":"I76"},
+      {"year":1960,"name":"Marne","lat":43.0,"lon":-85.88,"text":"Mrs. Austin dies, buried at Bennett Cemetery.","certainty":"verified","person":"I57"},
+      {"year":1944,"name":"Saint-Avold, Moselle, France","lat":49.10,"lon":6.70,"text":"Franklin Friend Brophy is killed in action (15 Nov 1944) and buried at Lorraine American Cemetery.","certainty":"verified","person":"I68"}
+    ]}
+  ]
+}

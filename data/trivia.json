@@ -1,0 +1,21 @@
+{
+  "questions": [
+    {"q":"What ship carried Heinrich Schenkel to Philadelphia in 1738?","o":["Hopewell","Robert and Alice","Mayflower","Rotterdam Merchant"],"a":1,"why":"Robert and Alice arrived 11 Sep 1738 from Rotterdam.","person":"I33"},
+    {"q":"What famous NYC riot involved patrolman Stephen Shangle?","o":["Draft Riots","Astor Place Riot","Dead Rabbits Riot","Tompkins Square Riot"],"a":2,"why":"On 4 July 1857 he walked unarmed to the Mulberry Street barricades.","person":"I42"},
+    {"q":"Which ironworks did Ezra Sanford supply by horseback?","o":["Sterling Iron Works","Saugus Iron Works","Cornwall Furnace","Hopewell Furnace"],"a":0,"why":"He hauled grain, flour and potash over the mountains and returned with iron bars.","person":"I29"},
+    {"q":"Which brook did Ezra Sanford dam for his mill?","o":["Wallkill","Mistucky Brook","Rogue River","Ramapo"],"a":1,"why":"Mistucky Brook, above Warwick, NY.","person":"I29"},
+    {"q":"Which ship did William Purrier sail on in 1635?","o":["Arbella","Hopewell","Speedwell","Griffin"],"a":1,"why":"Hopewell, 3 April 1635, London to Boston.","person":"R32"},
+    {"q":"Where was Geertje Hendricks Rijcken, wife of Andries Hoppe, born?","o":["Sweden","Denmark","Norway","Germany"],"a":2,"why":"Geertje was born in Norway.","person":"R24"},
+    {"q":"In 1653 Andries Hoppe served in which New Amsterdam company?","o":["Burgher Corps","Night Watch","Dragoons","Rattle Watch"],"a":0,"why":"Burgher Corps, Capt. Arent Van Hattem's company.","person":"R24"},
+    {"q":"Which online claim about Thomas Mapes is considered disproved?","o":["He lived in Southold","He was a surveyor","He was son of Francis Mapes and Anna Loveday","He married Sarah Purrier"],"a":2,"why":"The Magna Carta gateway line is disproved by WikiTree's Mapes project.","person":"R30"},
+    {"q":"Which river did pioneer Henry Shangle settle beside near Sparta, Michigan?","o":["Grand","Muskegon","Rogue","Flat"],"a":2,"why":"'Shangle's place on the Rogue River', by 1847.","person":"I36"},
+    {"q":"In 1870 the Joseph Lanna Shangle family briefly lived in which state?","o":["Vermont","Ohio","New Jersey","Indiana"],"a":0,"why":"Chittenden, Rutland County, Vermont.","person":"R3"},
+    {"q":"How was Rachel (Emmons) Shangle misindexed in the 1850 census?","o":["Rachel Shaw","Rachel Shaugh","Rachel Singleton","Rachel Shingle"],"a":1,"why":"WikiTree Emmons-2340 notes 'Rachel Shaugh'.","person":"I37"},
+    {"q":"Where is Franklin Friend Brophy buried?","o":["Normandy","Arlington","Lorraine American Cemetery, Saint-Avold","Brookwood, England"],"a":2,"why":"He was killed 15 Nov 1944 in the Lorraine Campaign.","person":"I68"},
+    {"q":"What was Romie 'Doc' Hodell's work in 1922?","o":["Stumper clearing logging stumps","Blacksmith","Schoolteacher","Railroad brakeman"],"a":0,"why":"He cleared stumps with horses and chains.","person":"I83"},
+    {"q":"What did the State Chemist find in David Hodell's body?","o":["Arsenic","Strychnine","Lead","Cyanide"],"a":1,"why":"Enough strychnine to kill a dozen men.","person":"I81"},
+    {"q":"What did Samuel Mapes Sr. sign in 1775?","o":["The Pledge to sustain the Continental Congress","The Mayflower Compact","A treaty with the Lenape","The Albany Plan"],"a":0,"why":"He was a signer of the 1775 Pledge and a militia Private.","person":"I23"},
+    {"q":"What name appears for Pearl Shangle in her daughter Betty's 2022 obituary?","o":["Okonski","Trumpatis","Parker","Averill"],"a":1,"why":"The obituary says 'Pearl (Trumpatis) Shangle'; the family chart says Okonski.","person":"I7"},
+    {"q":"Southold's original settlers numbered how many, including Richard Terry?","o":["7","13","21","40"],"a":1,"why":"Richard Terry was one of 13 original settlers.","person":"R36"}
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "_comment": "Curated editorial layer. Never overwritten by GEDCOM re-exports. Badges: verified | strong | unverified | disproved. Date strings use GEDCOM style (ABT 1690, 3 APR 1635).",
+  "persons": [
+    {"id":"R1","name":"Henrietta /Peet/","sex":"F","birth":{"date":"ABT 1836"},"badge":"strong"},
+    {"id":"R2","name":"Rosetta M. /Shangle/","sex":"F","badge":"strong"},
+    {"id":"R3","name":"William Miner /Shangle/","sex":"M","birth":{"date":"24 DEC 1860","place":"Sparta, Kent, Michigan, USA"},"death":{"date":"9 AUG 1945","place":"Grand Rapids, Kent, Michigan, USA"},"badge":"strong","note":"His FamilySearch life history places the family in Chittenden, Rutland County, Vermont in 1870 before they returned to Sparta."},
+    {"id":"R4","name":"Charles Albert /Shangle/","sex":"M","badge":"strong"},
+    {"id":"R5","name":"Delbert B. /Shangle/","sex":"M","badge":"strong"},
+    {"id":"R6","name":"Matilda /Mead/","sex":"F","birth":{"date":"1858"},"death":{"date":"1935"},"badge":"strong","note":"Second wife of Joseph Lanna Shangle (order of marriages inferred)."},
+    {"id":"R7","name":"Eugene L. /Shangle/","sex":"M","birth":{"date":"1883"},"death":{"date":"1961"},"badge":"strong","note":"Half-brother of James Almon Shangle."},
+    {"id":"R10","name":"David /Sanford/","sex":"M","birth":{"date":"24 FEB 1711","place":"Fairfield, Connecticut Colony"},"death":{"date":"16 APR 1767"},"badge":"strong"},
+    {"id":"R11","name":"Patience /Burroughs/","sex":"F","birth":{"date":"2 JAN 1710","place":"Stratford, Connecticut Colony"},"death":{"date":"1789"},"badge":"strong"},
+    {"id":"R12","name":"Thomas /Sanford/","sex":"M","birth":{"date":"2 MAY 1675","place":"Fairfield, Connecticut Colony"},"death":{"date":"20 MAY 1757"},"badge":"strong","note":"Son of Ezekiel Sanford."},
+    {"id":"R13","name":"Hannah /Stevens/","sex":"F","birth":{"date":"8 APR 1679","place":"Killingworth, Connecticut Colony"},"death":{"date":"18 MAY 1755"},"badge":"strong","note":"Daughter of Thomas Stevens (1630-1685) and Mary Ann Fletcher."},
+    {"id":"R14","name":"Ezekiel /Sanford/","sex":"M","birth":{"date":"1637","place":"Dorchester, Massachusetts Bay Colony"},"death":{"date":"5 OCT 1683","place":"Fairfield, Connecticut Colony"},"badge":"strong"},
+    {"id":"R15","name":"R. /Whelpley/","sex":"F","birth":{"date":"1640"},"death":{"date":"1697"},"badge":"strong"},
+    {"id":"R16","name":"Thomas /Sanford/","sex":"M","birth":{"date":"1608","place":"Hatfield Broad Oak, Essex, England"},"death":{"date":"18 OCT 1681","place":"Milford, Connecticut Colony"},"badge":"verified","note":"Puritan Great Migration settler: Dorchester 1634, freeman 9 Mar 1637, Milford CT 1641/42."},
+    {"id":"R17","name":"Sarah /Unknown/","sex":"F","death":{"date":"7 MAY 1681"},"badge":"unverified","note":"Surname unknown. The online claim of a wife 'Dorothy Meadows' is detached and considered disproved."},
+    {"id":"R18","name":"Ezekiel /Sanford/","sex":"M","birth":{"date":"1585","place":"Much Hadham, Hertfordshire, England"},"badge":"strong","note":"Baptized 1585/86."},
+    {"id":"R19","name":"Rose /Warner/","sex":"F","badge":"strong"},
+    {"id":"R20","name":"Paulus /Hopper/","sex":"M","birth":{"date":"1690","place":"Hackensack, New Jersey"},"death":{"date":"30 MAY 1740"},"badge":"strong"},
+    {"id":"R21","name":"Marritje /Quackenbosch/","sex":"F","birth":{"date":"16 FEB 1696","place":"New York"},"badge":"strong","note":"Baptized 16 Feb 1696."},
+    {"id":"R22","name":"Matthys Abbertus /Hoppe/","sex":"M","birth":{"date":"3 MAR 1658","place":"New Amsterdam"},"death":{"date":"1733"},"badge":"strong","note":"Baptized 3 Mar 1658; married Anna Paulus 2 May 1683, New York."},
+    {"id":"R23","name":"Anna /Paulus/","sex":"F","birth":{"place":"Albany, New York"},"badge":"strong"},
+    {"id":"R24","name":"Andries Willemszen /Hoppe/","sex":"M","birth":{"date":"ABT 1627","place":"Netherlands"},"death":{"date":"BEF 18 DEC 1658","place":"New Netherland"},"badge":"strong","note":"Merchant; 1653 private in the New Amsterdam Burgher Corps; 1657 Burgher."},
+    {"id":"R25","name":"Geertje Hendricks /Rijcken/","sex":"F","birth":{"place":"Norway"},"badge":"strong","note":"Born in Norway."},
+    {"id":"R26","name":"Cornelius /Kuyper/","sex":"M","birth":{"date":"1693","place":"Nyack, New York"},"death":{"date":"BEF 11 OCT 1759"},"badge":"strong"},
+    {"id":"R27","name":"Dirckje Lammertse /Smith/","sex":"F","birth":{"date":"24 OCT 1695","place":"Tappan, New York"},"death":{"date":"24 MAY 1759"},"badge":"strong"},
+    {"id":"R28","name":"Reijnier Pietersen /Quackenbosch/","sex":"M","badge":"strong"},
+    {"id":"R29","name":"Claesje /Jacobs/","sex":"F","badge":"strong"},
+    {"id":"R30","name":"Thomas /Mapes/","sex":"M","birth":{"date":"ABT 1628","place":"England"},"death":{"date":"19 OCT 1687","place":"Southold, Long Island, New York"},"badge":"verified","note":"Surveyor and Justice of the Peace in Southold. His parents are unknown."},
+    {"id":"R31","name":"Sarah /Purrier/","sex":"F","birth":{"date":"ABT 1630","place":"Olney, Buckinghamshire, England"},"death":{"date":"BEF 1698"},"badge":"verified"},
+    {"id":"R32","name":"William /Purrier/","sex":"M","birth":{"date":"ABT 1599","place":"Olney, Buckinghamshire, England"},"death":{"date":"BEF 26 JUL 1675","place":"Southold, New York"},"badge":"verified"},
+    {"id":"R33","name":"Alice /Knight/","sex":"F","badge":"verified"},
+    {"id":"R34","name":"Nathaniel /Terry/","sex":"M","birth":{"date":"7 JAN 1656"},"death":{"date":"23 OCT 1723","place":"Southold, New York"},"badge":"strong"},
+    {"id":"R35","name":"Mary /Horton/","sex":"F","birth":{"date":"1663"},"death":{"date":"1728"},"badge":"strong"},
+    {"id":"R36","name":"Richard /Terry/","sex":"M","birth":{"date":"ABT 1618","place":"England"},"death":{"date":"BEF 26 JUL 1675","place":"Southold, New York"},"badge":"verified","note":"One of Southold's 13 original settlers; town recorder and court clerk."},
+    {"id":"R37","name":"Abigail /Lines/","sex":"F","badge":"strong"},
+    {"id":"R38","name":"John /Purrier/","sex":"M","badge":"unverified","note":"Reported parent of William Purrier; unsourced."},
+    {"id":"R39","name":"Jane /Rutland/","sex":"F","badge":"unverified","note":"Reported parent of William Purrier; unsourced."},
+    {"id":"R40","name":"Francis /Mapes/","sex":"M","badge":"disproved","note":"Circulating-tree claim only."},
+    {"id":"R41","name":"Anna /Loveday/","sex":"F","badge":"disproved","note":"Circulating-tree claim only."},
+    {"id":"R42","name":"James /Friend/","sex":"M","birth":{"date":"ABT 1832"},"badge":"strong"},
+    {"id":"R43","name":"Sarah Phidelia /Carpenter/","sex":"F","birth":{"date":"ABT 1842"},"badge":"strong"},
+    {"id":"R44","name":"Jacob Van Buren /LePard/","sex":"M","birth":{"date":"30 JUN 1836","place":"Seneca, Ohio"},"death":{"date":"3 JUL 1893"},"badge":"strong"},
+    {"id":"R45","name":"Blanche D. /Austin/","sex":"F","birth":{"date":"1899"},"death":{"date":"1995"},"badge":"strong"},
+    {"id":"R46","name":"Otis W. /Austin/","sex":"M","birth":{"date":"1870"},"death":{"date":"1965"},"badge":"strong"},
+    {"id":"R47","name":"Eva M. /Rice/","sex":"F","birth":{"date":"1877"},"death":{"date":"1966"},"badge":"strong"}
+  ],
+  "families": [
+    {"id":"EF1","husb":"I38","wife":"R1","chil":["I15","R2","R3","R4","R5"],"badge":"strong","note":"Parents of James Almon Shangle: consistent across FamilySearch and WikiTree. Pull the 1860 Sparta census and 1940 MI death certificate to promote to Verified."},
+    {"id":"EF2","husb":"I38","wife":"R6","chil":["R7"],"badge":"strong","note":"Remarriage example: Joseph Lanna Shangle and Matilda Mead."},
+    {"id":"EF3","husb":"R10","wife":"R11","chil":["I29"],"badge":"strong"},
+    {"id":"EF4","husb":"R12","wife":"R13","chil":["R10"],"badge":"strong"},
+    {"id":"EF5","husb":"R14","wife":"R15","chil":["R12"],"badge":"strong"},
+    {"id":"EF6","husb":"R16","wife":"R17","chil":["R14"],"badge":"verified"},
+    {"id":"EF7","husb":"R18","wife":"R19","chil":["R16"],"badge":"strong"},
+    {"id":"EF8","husb":"R20","wife":"R21","chil":["I31"],"badge":"strong"},
+    {"id":"EF9","husb":"R22","wife":"R23","chil":["R20"],"badge":"strong"},
+    {"id":"EF10","husb":"R24","wife":"R25","chil":["R22"],"badge":"strong"},
+    {"id":"EF11","husb":"R26","wife":"R27","chil":["I32"],"badge":"strong"},
+    {"id":"EF12","husb":"R28","wife":"R29","chil":["R21"],"badge":"strong"},
+    {"id":"EF13","husb":"R30","wife":"R31","chil":["I25"],"badge":"verified"},
+    {"id":"EF14","husb":"R32","wife":"R33","chil":["R31"],"badge":"verified"},
+    {"id":"EF15","husb":"R34","wife":"R35","chil":["I26"],"badge":"strong"},
+    {"id":"EF16","husb":"R36","wife":"R37","chil":["R34"],"badge":"strong"},
+    {"id":"EF17","husb":"R38","wife":"R39","chil":["R32"],"badge":"unverified","note":"Parents of William Purrier remain unsourced."},
+    {"id":"EF18","husb":"R40","wife":"R41","chil":["R30"],"badge":"disproved","note":"Disproved Magna Carta gateway attachment (WikiTree Mapes project)."},
+    {"id":"EF19","husb":"R42","wife":"R43","chil":["I72"],"badge":"strong"},
+    {"id":"EF20","husb":"R44","chil":["I73"],"badge":"strong"},
+    {"id":"EF21","husb":"I63","wife":"R45","chil":[],"badge":"strong","note":"FamilySearch lists Blanche D. Austin as wife of Oscar V. Averill."},
+    {"id":"EF22","husb":"R46","wife":"R47","chil":["R45"],"badge":"strong","note":"Married 10 Mar 1898."}
+  ],
+  "patches": {
+    "I38": {"birth":{"date":"21 MAR 1832","place":"New York, USA"},"death":{"date":"9 SEP 1901","place":"Sparta, Kent, Michigan, USA"},"badge":"strong","note":"Son of pioneer Henry Shangle and Rachel Emmons; father of James Almon Shangle with Henrietta Peet, then of Eugene with Matilda Mead."},
+    "I37": {"birth":{"date":"1804","place":"New Jersey, USA"},"badge":"verified"},
+    "I15": {"badge":"strong","note":"Born in Sparta, Kent County, MI, in the first Michigan-born generation after pioneer Henry Shangle settled on the Rogue River by 1847. Parents: Joseph Lanna Shangle and Henrietta Peet (Strong Lead; promote to Verified with the 1860 Sparta census and 1940 MI death certificate)."},
+    "I29": {"birth":{"date":"5 APR 1747","place":"Killingworth, Middlesex, Connecticut Colony"},"death":{"date":"22 APR 1822","place":"Warwick, Orange, New York, USA"},"badge":"verified"},
+    "I23": {"badge":"verified"},
+    "I25": {"badge":"verified","note":"Son of Thomas Mapes and Sarah Purrier. Father of Samuel Mapes Sr."},
+    "I26": {"badge":"strong"},
+    "I31": {"birth":{"date":"13 MAR 1720"},"note":"Baptized 13 Mar 1720."},
+    "I32": {"badge":"strong"},
+    "I7":  {"badge":"unverified"},
+    "I42": {"badge":"unverified"},
+    "I33": {"badge":"strong"},
+    "I68": {"badge":"verified"},
+    "I81": {"badge":"verified"},
+    "I83": {"badge":"verified"},
+    "I49": {"badge":"unverified"},
+    "I50": {"badge":"unverified"},
+    "I44": {"badge":"strong"},
+    "I63": {"badge":"strong"},
+    "I72": {"badge":"strong","birth":{"date":"ABT 1871","place":"Michigan, USA"}},
+    "I73": {"badge":"strong","birth":{"date":"9 NOV 1874","place":"Lake Odessa, Ionia, Michigan, USA"},"death":{"date":"1932"}},
+    "I36": {"badge":"verified"},
+    "I35": {"badge":"strong"}
+  },
+  "aliases": {
+    "I37": ["Rachel Shaugh (1850 census misindex)"],
+    "I17": ["Levi Runnells (census misindex)"],
+    "I33": ["Duke Henry Schenkle","Heinrich Schenkel"],
+    "I35": ["John Peter Schenkel"],
+    "I36": ["Heinrich Schenkel line: Schenkel to Shangle"],
+    "I7": ["Pearl Pauline Okonski","Pearl (Trumpatis) Shangle"],
+    "I10": ["Betty M. Parker"],
+    "I65": ["Harrison Brophy"],
+    "I44": ["Garnett Maud Austin"],
+    "R16": ["Thomas Sanforde"],
+    "R3": ["Wm. Miner Shangle"]
+  },
+  "dossiers": {
+    "I29": {
+      "featured": true, "lines": ["Sanford"],
+      "headline": "The mountain mill above Warwick",
+      "story": [
+        "Ezra Sanford (5 Apr 1747 Killingworth, CT - 22 Apr 1822 Warwick, NY) settled high on the mountains above Warwick, New York, before the Revolution, partly to escape the swamp fevers of the valley below.",
+        "There he dammed Mistucky Brook and ran a grist mill, potash works, blacksmith shop and general store. Wagon roads were few, so he hauled grain, flour and potash over the mountains on horseback to the Sterling Iron Works, returning with long flat iron bars bent over the horses' backs and tied along their necks so the brush wouldn't rip them off.",
+        "In 1777 he served as a Private in the 4th Connecticut Militia during the Fishkill Campaign (DAR Ancestor #A100059). He is buried in Warwick Cemetery, Orange County, NY."
+      ],
+      "claims": [
+        {"text":"Revolutionary War patriot, DAR Ancestor #A100059; Private, 4th Connecticut Militia, Fishkill Campaign (1777).","badge":"verified"},
+        {"text":"Operated a mill, potash works, smithy and store on Mistucky Brook.","badge":"strong"},
+        {"text":"Ancestry back through David, Thomas, Ezekiel and Thomas Sanford to England (1585).","badge":"strong"}
+      ],
+      "sources": [{"label":"WikiTree Sanford-435","url":"https://www.wikitree.com/wiki/Sanford-435"},{"label":"WikiTree Sanford-212","url":"https://www.wikitree.com/wiki/Sanford-212"}]
+    },
+    "R16": {
+      "lines": ["Sanford"],
+      "headline": "A Puritan from Hatfield Broad Oak",
+      "story": [
+        "Thomas Sanford (1608 Hatfield Broad Oak, Essex - 18 Oct 1681 Milford, CT) crossed in the Puritan Great Migration, settling in Dorchester, Massachusetts by 1634. He became a freeman on 9 Mar 1637 and removed to Milford, Connecticut in 1641/42.",
+        "His wife Sarah died 7 May 1681. An online claim that she was 'Dorothy Meadows' is detached and disproved; her surname is unknown.",
+        "Sub-lines opened from this branch: Edward Hinman (abt. 1627 Rutland - 1681) and Hannah Stiles (dau. of Francis Stiles); Edward Burrowes Sr. (abt. 1644 Bristol - 1705); Edward Higby Sr. (1616-1699) and Jedidah Skidmore; Thomas Stevens (1630-1685) and Mary Ann Fletcher; Henry Wakeley (1620-1689) and Sarah Burt."
+      ],
+      "claims": [
+        {"text":"Great Migration settler; Dorchester 1634; freeman 9 Mar 1637; Milford CT 1641/42.","badge":"verified"},
+        {"text":"Wife 'Dorothy Meadows' - online claim.","badge":"disproved"},
+        {"text":"Wife Sarah's surname.","badge":"unverified"}
+      ],
+      "sources": [{"label":"WikiTree Sanford-212","url":"https://www.wikitree.com/wiki/Sanford-212"},{"label":"WikiTree Sanford-435","url":"https://www.wikitree.com/wiki/Sanford-435"}]
+    },
+    "R18": {
+      "lines": ["Sanford"],
+      "headline": "The earliest Sanford: Much Hadham, 1585",
+      "story": ["Ezekiel Sanford, baptized 1585/86 at Much Hadham, Hertfordshire, and his wife Rose Warner are the furthest-back Sanford ancestors in this encyclopedia, father and mother of the Great Migration settler Thomas Sanford."],
+      "claims": [{"text":"Baptism at Much Hadham, 1585/86, and marriage to Rose Warner.","badge":"strong"}],
+      "sources": [{"label":"WikiTree Sanford-212","url":"https://www.wikitree.com/wiki/Sanford-212"}]
+    },
+    "I42": {
+      "featured": true, "lines": ["Shangle"],
+      "headline": "An unarmed patrolman at the Dead Rabbits barricades",
+      "story": [
+        "On 4 July 1857 New York's Dead Rabbits and Bowery Boys fought through the Sixth Ward. Stephen Shangle, a patrolman of the 19th Ward in the new Metropolitan Police, walked without badge or club alongside Officer Ellis to the Mulberry Street barricades at 8 p.m. to demand a truce.",
+        "Frank Leslie's Illustrated Newspaper (18 Jul 1857) pictured 'a Dead Rabbit, falling at the feet of policeman Shangles' - the spelling is the engraver's. Later Stephen was a Night Inspector at the New York Custom-House (1875-1883+).",
+        "He is a collateral cousin: his exact parents in the Heinrich Schenkel line are still unproven."
+      ],
+      "claims": [
+        {"text":"Metropolitan Police patrolman in the 1857 Dead Rabbits Riot.","badge":"strong"},
+        {"text":"Night Inspector, NY Custom-House, 1875-1883+.","badge":"strong"},
+        {"text":"Exact parents in the Schenkel line.","badge":"unverified"}
+      ],
+      "sources": [{"label":"Library of Congress LC-USZ62-121644","url":"https://www.loc.gov/pictures/item/98510936/"}]
+    },
+    "I68": {
+      "featured": true, "lines": ["Brophy","Friend"],
+      "headline": "Killed in action in Lorraine, 15 November 1944",
+      "story": [
+        "Franklin Friend Brophy (1920 - 15 Nov 1944), son of Samuel Harrison Brophy and Ethel Mildred Friend of Evart, Michigan, was killed in action at age 24 during the Lorraine Campaign in eastern France.",
+        "He is buried at Lorraine American Cemetery and Memorial, Saint-Avold, Moselle: the final pin on the Michigan Convergence map."
+      ],
+      "claims": [{"text":"KIA 15 Nov 1944, Lorraine Campaign; buried Saint-Avold.","badge":"verified"}],
+      "sources": [{"label":"FamilySearch G93C-WWN","url":"https://ancestors.familysearch.org/en/G93C-WWN"}]
+    },
+    "R24": {
+      "featured": true, "lines": ["Hopper"],
+      "headline": "A Burgher of New Amsterdam with a Norwegian wife",
+      "story": [
+        "Andries Willemszen Hoppe (abt. 1627 Netherlands - before 18 Dec 1658) was a merchant in New Amsterdam. In 1653 he served as a private in Capt. Arent Van Hattem's company of the Burgher Corps, and in 1657 he became a Burgher.",
+        "His wife Geertje Hendricks Rijcken was born in Norway. The Hopper farm in the Hackensack valley stayed in the family nearly until 1900."
+      ],
+      "claims": [{"text":"1653 Burgher Corps private; 1657 Burgher.","badge":"strong"},{"text":"Wife Geertje born in Norway.","badge":"strong"}],
+      "sources": [{"label":"WikiTree Hoppe-729","url":"https://www.wikitree.com/wiki/Hoppe-729"},{"label":"WikiTree Hoppe-728","url":"https://www.wikitree.com/wiki/Hoppe-728"},{"label":"WikiTree Quackenbosch-5","url":"https://www.wikitree.com/wiki/Quackenbosch-5"}]
+    },
+    "I81": {
+      "featured": true, "lines": ["Hodell"],
+      "headline": "The 1922 White Cloud case",
+      "story": [
+        "David Hodell (abt. 1855 - 4 Feb 1922), a carpenter and barn builder, collapsed and died suddenly outside White Cloud, Michigan at age 67. His wife Nina ran a Detroit rooming house, while David stayed near his children in White Cloud and Goodwell Township.",
+        "The death was first called a stroke. David was exhumed twice from Ashland Center Cemetery in Grant, MI in 1922; State Chemist Charles Bliss reported enough strychnine to kill a dozen men.",
+        "Meady Hodell and her mother Alice Dudgeon were convicted in late 1922; Meady served over 26 years before commutation. See also his son Romie 'Doc' Hodell."
+      ],
+      "claims": [{"text":"Died 4 Feb 1922; strychnine found on exhumation; two convictions.","badge":"verified"}],
+      "sources": [{"label":"Internet Archive: full case narrative","url":"https://archive.org/stream/deathsofdavidrom00keip/deathsofdavidrom00keip_djvu.txt"},{"label":"Curator 135, Episode 102","url":"https://curator135.com/2026/02/27/trouble-in-white-cloud-the-story-of-the-hodells-and-dudgeons/"}]
+    },
+    "I83": {
+      "lines": ["Hodell"],
+      "headline": "Doc Hodell, the stumper",
+      "story": ["Romie 'Doc' Hodell (abt. 1896 - May 1922) worked as a 'stumper', clearing logging stumps with horses and chains. He was found dead in a barn in May 1922 at age 26, in a staged hanging - the second death in the White Cloud case."],
+      "claims": [{"text":"Found dead May 1922, a staged hanging.","badge":"verified"}],
+      "sources": [{"label":"Curator 135, Episode 102","url":"https://curator135.com/2026/02/27/trouble-in-white-cloud-the-story-of-the-hodells-and-dudgeons/"}]
+    },
+    "I33": {
+      "lines": ["Shangle"],
+      "headline": "Heinrich Schenkel and the ship Robert and Alice",
+      "story": ["A Palatine German from Edenkoben, Heinrich Schenkel sailed from Rotterdam on the ship Robert and Alice, arriving at Philadelphia on 11 Sep 1738. He settled in Morris County, New Jersey; his will was proved in June 1769/70. His children anglicized Schenkel to Shangle.", "WikiTree lists his birth as 1677; the family chart says about 1690."],
+      "claims": [{"text":"Arrived Philadelphia 11 Sep 1738 on Robert and Alice.","badge":"strong"},{"text":"Birth year 1677 vs about 1690.","badge":"unverified"}],
+      "sources": [{"label":"WikiTree Schenkel-398","url":"https://www.wikitree.com/wiki/Schenkel-398"}]
+    },
+    "I36": {
+      "lines": ["Shangle"],
+      "headline": "Shangle's place on the Rogue River",
+      "story": ["Henry Shangle (abt. 1797 NJ - abt. 1856 Sparta, MI) was the pioneer who set up 'Shangle's place on the Rogue River just east of what is now Sparta' by 1847. His wife Rachel (Emmons) appears in the 1850 census, misindexed as 'Rachel Shaugh'."],
+      "claims": [{"text":"Settled Sparta Township by 1847; enumerated in 1850.","badge":"verified"},{"text":"Rachel Emmons indexed as 'Rachel Shaugh' (WikiTree Emmons-2340).","badge":"verified"}],
+      "sources": [{"label":"WikiTree Emmons-2340","url":"https://www.wikitree.com/wiki/Emmons-2340"},{"label":"WikiTree Schenkel-397","url":"https://www.wikitree.com/wiki/Schenkel-397"}]
+    },
+    "I38": {
+      "featured": true, "lines": ["Shangle"],
+      "headline": "The brick-wall breakthrough: a father for James Almon",
+      "story": [
+        "Joseph Lanna Shangle (21 Mar 1832 NY - 9 Sep 1901 Sparta, MI), son of pioneer Henry Shangle and Rachel Emmons, is the strong-lead father of James Almon Shangle (1859-1940), with Henrietta Peet (b. abt. 1836).",
+        "Siblings listed on FamilySearch (LZL7-257) and WikiTree (Shangle-21): Rosetta M., William Miner (24 Dec 1860 - 9 Aug 1945), Charles Albert and Delbert B. A half-brother, Eugene L. (1883-1961), came from Joseph's later marriage to Matilda Mead (1858-1935).",
+        "William Miner's life history places the family in Chittenden, Rutland County, Vermont in 1870 before they returned to Sparta."
+      ],
+      "claims": [
+        {"text":"Joseph Lanna and Henrietta Peet are parents of James Almon Shangle.","badge":"strong"},
+        {"text":"Family lived in Chittenden, Vermont in 1870.","badge":"strong"},
+        {"text":"Remarriage to Matilda Mead; son Eugene L. (1883-1961).","badge":"strong"}
+      ],
+      "sources": [{"label":"FamilySearch LZL7-257","url":"https://ancestors.familysearch.org/en/LZL7-257/william-miner-shangle-1860-1945"},{"label":"WikiTree Shangle-21","url":"https://www.wikitree.com/wiki/Shangle-21"},{"label":"WikiTree Emmons-2340","url":"https://www.wikitree.com/wiki/Emmons-2340"},{"label":"WikiTree Schenkel-397","url":"https://www.wikitree.com/wiki/Schenkel-397"}]
+    },
+    "I7": {
+      "featured": true, "lines": ["Shangle"],
+      "headline": "Okonski or Trumpatis? The Pearl Shangle remarriage lead",
+      "story": [
+        "Pearl Francis (also Pauline) Shangle (1904-1994) is recorded in the family chart as Pearl Okonski, wife of Rev. Karold Albert Shangle (1901-1988). But the 2022 obituary of her daughter Betty M. Parker lists her parents as 'Karold & Pearl (Trumpatis) Shangle'.",
+        "The family researcher believes Pearl was likely remarried, which could explain why Trumpatis appears alongside Okonski: a prior or later marriage, or a stepfather's surname. Next steps: the 1910 and 1920 censuses and a marriage record search."
+      ],
+      "claims": [
+        {"text":"Maiden name Okonski (family chart).","badge":"unverified"},
+        {"text":"Maiden name Trumpatis (2022 obituary of daughter Betty Parker).","badge":"unverified"},
+        {"text":"Remarriage hypothesis explains both surnames.","badge":"unverified"}
+      ],
+      "sources": [{"label":"Betty Parker obituary, Dignity Memorial","url":"https://www.dignitymemorial.com/obituaries/grand-rapids-mi/betty-parker-10943302"}]
+    },
+    "R30": {
+      "featured": true, "lines": ["Mapes"],
+      "headline": "Fact-check: the Mapes Magna Carta gateway claim",
+      "story": [
+        "Thomas Mapes (abt. 1628 England - 19 Oct 1687 Southold, Long Island) was a surveyor and Justice of the Peace. With Sarah Purrier he was the father of Jonathan Mapes (1670-1747).",
+        "Many Ancestry and Geni trees attach Thomas to Francis Mapes and Anna Loveday, a supposed Magna Carta gateway line. WikiTree's Mapes project documents that this relationship is considered disproved. Thomas Mapes' parents remain unknown."
+      ],
+      "claims": [
+        {"text":"Thomas Mapes of Southold, husband of Sarah Purrier.","badge":"verified"},
+        {"text":"Son of Francis Mapes and Anna Loveday (Magna Carta gateway).","badge":"disproved"},
+        {"text":"True parents.","badge":"unverified"}
+      ],
+      "sources": [{"label":"WikiTree Mapes-38","url":"https://www.wikitree.com/wiki/Mapes-38"}]
+    },
+    "I23": {
+      "featured": true, "lines": ["Mapes"],
+      "headline": "Pledge signer of 1775",
+      "story": ["Samuel Mapes Sr. (14 Feb 1735 Southold - 6 Feb 1820 Howells, NY) signed the 1775 Pledge to sustain the Continental Congress and served as a Private in the 2nd Regiment, Ulster County Militia under Col. James McClaghry. He is buried in Mapes Cemetery, Howells, Orange County."],
+      "claims": [{"text":"1775 Pledge signer; Private, 2nd Ulster Co. Militia.","badge":"verified"}],
+      "sources": [{"label":"WikiTree Mapes-140","url":"https://www.wikitree.com/wiki/Mapes-140"}]
+    },
+    "R32": {
+      "featured": true, "lines": ["Mapes"],
+      "headline": "Aboard the Hopewell, 3 April 1635",
+      "story": ["William Purrier (abt. 1599 Olney, Buckinghamshire - before 26 Jul 1675 Southold, NY) and his wife Alice Knight sailed from London to Boston aboard the Hopewell on 3 April 1635, with daughters Mary, Sarah and Katherine. His will is dated 13 Dec 1671.", "His parents (John Purrier and Jane Rutland) remain unsourced."],
+      "claims": [{"text":"Sailed on the Hopewell, 3 Apr 1635.","badge":"verified"},{"text":"Parents John Purrier and Jane Rutland.","badge":"unverified"}],
+      "sources": [{"label":"WikiTree Purrier-3","url":"https://www.wikitree.com/wiki/Purrier-3"}]
+    },
+    "R36": {
+      "lines": ["Terry"],
+      "headline": "One of Southold's thirteen",
+      "story": ["Richard Terry (abt. 1618 England - before 26 Jul 1675 Southold) was one of Southold's 13 original settlers, town recorder and court clerk. His son Nathaniel Terry (1656-1723) married Mary Horton; their daughter Mary Terry (1701-1755) married Jonathan Mapes."],
+      "claims": [{"text":"Original settler, recorder and clerk of Southold.","badge":"verified"}],
+      "sources": [{"label":"WikiTree Terry-18","url":"https://www.wikitree.com/wiki/Terry-18"}]
+    },
+    "I49": {
+      "lines": ["Lundquist"],
+      "headline": "The Swedish farm family of Casnovia and Sparta",
+      "story": ["Albert Lundquist (abt. 1871 - after Jan 1949) and Emma Helena Klint (abt. 1878 - after Sep 1944) raised 13 children in the Casnovia and Sparta Swedish farming community. In Jan 1949 Albert closed the Vine Street house to stay with daughters in Grand Rapids.", "Open question: the exact Swedish parishes and emigration dates for both."],
+      "claims": [{"text":"Parents of 13 children.","badge":"strong"},{"text":"Swedish parishes and emigration dates.","badge":"unverified"}],
+      "sources": [{"label":"Sentinel-Leader, 7 Sep 1944 and Jan 1949","url":"https://spartahistory.org/"}]
+    },
+    "I44": {
+      "lines": ["Austin"],
+      "headline": "Which Austin family? The Ravenna question",
+      "story": ["Garnet Maud Austin (1911-1997) grew up in Ravenna, Michigan and married Wesley Lundquist. FamilySearch links Blanche D. Austin (1899-1995, wife of Oscar V. Averill) to Otis W. Austin (1870-1965) and Eva M. Rice (1877-1966), who married 10 Mar 1898. Whether that is Garnet's family needs the 1910/1920 Ravenna census, and the 28 Dec 1960 Bennett Cemetery obituary."],
+      "claims": [{"text":"Blanche D. Austin is a daughter of Otis W. Austin and Eva Rice.","badge":"strong"},{"text":"Garnet Maud is a sister of Blanche.","badge":"unverified"}],
+      "sources": [{"label":"FamilySearch L2KB-YHK","url":"https://ancestors.familysearch.org/en/L2KB-YHK"},{"label":"Sentinel-Leader, 28 Dec 1960","url":"https://spartahistory.org/"}]
+    },
+    "I72": {
+      "lines": ["Friend"],
+      "headline": "From Barry County to Lake Odessa",
+      "story": ["George Edgar Friend (abt. 1871 MI) is traced to James Friend (abt. 1832) and Sarah Phidelia Carpenter (abt. 1842) of Barry County, Michigan (Strong Lead). His wife Clara Belle LePard (9 Nov 1874 Lake Odessa - 1932) is the daughter of Jacob Van Buren LePard (30 Jun 1836 Seneca, OH - 3 Jul 1893)."],
+      "claims": [{"text":"George Edgar Friend, son of James Friend and Sarah Phidelia Carpenter.","badge":"strong"},{"text":"Clara Belle LePard, daughter of Jacob Van Buren LePard.","badge":"strong"}],
+      "sources": [{"label":"FamilySearch L6N1-D9G","url":"https://ancestors.familysearch.org/en/L6N1-D9G/emily-minerva-friend-1859-1941"},{"label":"FamilySearch K4X3-2T4","url":"https://ancestors.familysearch.org/en/K4X3-2T4/clara-belle-lepard-1874-1932"},{"label":"WikiTree LePard surname","url":"https://www.wikitree.com/genealogy/LEPARD"}]
+    }
+  },
+  "bounties": [
+    {"title":"Parents of Heinrich Schenkel in Edenkoben","person":"I33","text":"Find baptism and church records in the Palatinate that settle 1677 vs about 1690.","badge":"unverified"},
+    {"title":"Promote James Almon's parents to Verified","person":"I15","text":"Pull the 1860 Sparta, Kent Co. census and the 1940 Michigan death certificate naming Joseph Lanna Shangle and Henrietta Peet.","badge":"strong"},
+    {"title":"Pearl Shangle: Okonski or Trumpatis?","person":"I7","text":"Search 1910/1920 censuses and Michigan marriage records for a prior or later marriage.","badge":"unverified"},
+    {"title":"Stephen Shangle's parents","person":"I42","text":"NYC/Brooklyn census and death certificate to place him in the Heinrich Schenkel line.","badge":"unverified"},
+    {"title":"Swedish parishes of Albert Lundquist and Emma Klint","person":"I49","text":"Identify exact parishes and emigration dates for the Casnovia farm family.","badge":"unverified"},
+    {"title":"Is Garnet Maud Austin a sister of Blanche?","person":"I44","text":"1910/1920 Ravenna census plus the 28 Dec 1960 Bennett Cemetery obituary.","badge":"strong"},
+    {"title":"Parents of Thomas Mapes","person":"R30","text":"Thomas Mapes' parents are unknown. Disproved Francis Mapes line must not be re-attached.","badge":"unverified"},
+    {"title":"Parents of William Purrier","person":"R32","text":"John Purrier and Jane Rutland are unsourced; look for Olney parish records.","badge":"unverified"},
+    {"title":"Maiden name of Nina Hodell","person":"I82","text":"Wife of David Hodell; maiden name pending.","badge":"unverified"},
+    {"title":"Thomas Sanford's wife Sarah","person":"R17","text":"Surname unknown; the 'Dorothy Meadows' claim is disproved.","badge":"unverified"}
+  ],
+  "events": [
+    {"y":1635,"m":4,"d":3,"title":"Hopewell sails from London","text":"William Purrier, wife Alice and three daughters sail for Boston aboard the Hopewell.","person":"R32","kind":"arrival"},
+    {"y":1738,"m":9,"d":11,"title":"Robert and Alice arrives at Philadelphia","text":"Heinrich Schenkel arrives from Rotterdam.","person":"I33","kind":"arrival"},
+    {"y":1857,"m":7,"d":4,"title":"Dead Rabbits Riot begins","text":"Stephen Shangle walks to the Mulberry Street barricades at 8 p.m. to demand a truce.","person":"I42","kind":"event"},
+    {"y":1922,"m":2,"d":4,"title":"David Hodell dies near White Cloud","text":"The first death in the 1922 White Cloud case.","person":"I81","kind":"event"},
+    {"y":1944,"m":11,"d":15,"title":"Franklin Friend Brophy killed in action","text":"Lorraine Campaign, eastern France.","person":"I68","kind":"event"},
+    {"y":1637,"m":3,"d":9,"title":"Thomas Sanford made a freeman","text":"Dorchester, Massachusetts Bay Colony.","person":"R16","kind":"event"},
+    {"y":1775,"title":"1775 Pledge","text":"Samuel Mapes Sr. signs the Pledge to sustain the Continental Congress in Ulster County.","person":"I23","kind":"event"},
+    {"y":1944,"m":6,"d":6,"title":"D-Day","text":"Allied landings in Normandy; five months later Franklin Brophy fights in Lorraine.","kind":"world"},
+    {"y":1776,"m":7,"d":4,"title":"Declaration of Independence","text":"The thirteen colonies declare independence.","kind":"world"}
+  ]
+}
